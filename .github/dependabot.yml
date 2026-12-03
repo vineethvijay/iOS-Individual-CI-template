@@ -1,0 +1,15 @@
+version: 2
+updates:
+  - package-ecosystem: "bundler"
+    directory: "/"
+    schedule:
+      interval: "cron"
+      cronjob: "0 7 * * *"
+      timezone: "Europe/Amsterdam"
+    cooldown:
+      default-days: 0
+
+groups:
+  bundler:
+    patterns:
+      - "*"
